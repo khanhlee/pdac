@@ -1,0 +1,14 @@
+# Phikon feature-extraction environment (versions recorded in 05_Phikon provenance files)
+name: pdac-phikon
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas
+  - pillow
+  - tifffile
+  - pip
+  - pip:
+      - torch==2.2.2
+      - transformers==4.40.2

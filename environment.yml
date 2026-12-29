@@ -1,0 +1,14 @@
+# Analysis environment (versions used to produce the derived tables and Figure 2)
+name: pdac-core28
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.3.3
+  - pandas=2.3.3
+  - scipy=1.16.2
+  - matplotlib=3.10.9
+  - pillow
+  - scikit-learn
+  - scanpy        # only for scripts that read the raw H5AD
+  - anndata
